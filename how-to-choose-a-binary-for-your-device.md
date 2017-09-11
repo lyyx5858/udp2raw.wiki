@@ -21,7 +21,7 @@ Make sure you have installed a virtual machine software(such as VMware or Virtua
 
 Download and import `lede-17.01.2-x86_virtual_machine_image_with_udp2raw_pre_installed.zip`,Its less than 10MB.
 
-Use the udp2raw inside virtual machine.
+Use the udp2raw inside virtual machine(make sure the virtual machine runs at bridged mode).
 
 ### Other Linux-based Device
 You have to build by yourself. Check:
