@@ -19,9 +19,7 @@ For little-endian system,use udp2raw_mips24kc_le
 
 Make sure you have installed a virtual machine software(such as VMware or VirtualBox).
 
-Download and import `lede-17.01.2-x86_virtual_machine_image.zip`,Its less than 10MB.
-
-Use udp2raw_x86 inside the virtual machine(make sure network adapter of this virtual machine runs at bridged mode).
+Download and import `lede-17.01.2-x86_virtual_machine_image.zip`,Its less than 10MB. Run udp2raw_x86_asm_aes inside the virtual machine(make sure network adapter of this virtual machine runs at bridged mode).NOTE: you can copy udp2raw into the virtual machine by using scp.
 
 ### Other Linux-based Device
 You have to build by yourself. Check:
