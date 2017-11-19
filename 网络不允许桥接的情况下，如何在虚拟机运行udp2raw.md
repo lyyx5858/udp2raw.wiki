@@ -13,7 +13,7 @@
 
 ![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/mac_nat_vb1.PNG)
 
-![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/mac_nat_vb2.PNG)
+![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/mac_nat_vb4.PNG)
 
 ![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/mac_nat_vb3.PNG)
 
