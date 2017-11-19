@@ -8,7 +8,7 @@
 # Macos + Virtual Box
 
 ### 虚拟机网络配置
-在VirtualBox的全局设置里，新建一个host-only网络,名称为vboxnet0,使用默认设置(确保dhcp是开启的)
+在VirtualBox的全局设置里，新建一个host-only网络(默认名称为vboxnet0),使用默认设置(确保dhcp是开启的)
 把虚拟机的网络设置成刚才创建的host-only网路
 
 ### mac上开启ipforward nat
@@ -39,11 +39,15 @@ echo `nameserver 8.8.8.8` >>/etc/resolv.conf #添加dns
 # Windows + VirtualBox/VMware
 
 ### 虚拟机网络配置（VirtualBox）
-在VirtualBox的全局设置里，新建一个host-only网络,名称为vboxnet0,但是要关掉dhcp(因为windows网络共享功能会自带dhcp)。
+在VirtualBox的全局设置里，新建一个host-only网络,但是要关掉dhcp(因为windows网络共享功能会自带dhcp)。
 
 把虚拟机的网络设置成刚才创建的host-only网路
 
 注：因为virtualBox的原因，关掉dhcp后最好重启一下Windows，否则有可能没有真正关掉。
+
+![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/windows_nat_vb1.PNG)
+
+![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/windows_nat_vb2.PNG)
 
 ### 虚拟机网络配置（VMware）
 在VMware的Edit-->virtual network editor里，新建一个host-only网络，关掉dhcp。
