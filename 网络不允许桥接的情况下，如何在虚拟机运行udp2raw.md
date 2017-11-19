@@ -1,4 +1,4 @@
-== Macos + Virtual Box
+# Macos + Virtual Box
 在mac上运行：
 ```
 sudo su # 先切换到root账号
