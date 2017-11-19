@@ -3,7 +3,7 @@
 
 这种情况也是有解决办法的。思路是用虚拟机提供的host-only网路，然后自己手动在Mac/Windows上设置NAT，把网络分享给虚拟机。
 
-(注：不可以用虚拟机自带的NAT功能。无论是Vmware还是virtualBox, 都没有实现真正的NAT)
+(注：不可以用虚拟机自带的NAT功能。无论是Vmware还是virtualBox的NAT，都不是真正的NAT)
 
 # Macos + Virtual Box
 
