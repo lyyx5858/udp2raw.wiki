@@ -60,5 +60,6 @@ echo `nameserver 8.8.8.8` >>/etc/resolv.conf #添加dns
 
 ### 总结
 
-以上就是全部配置了。因为windows的网络分享功能自带dhcp和dns，所以设置方法和Mac稍有区别。
+以上就是全部配置了。因为windows的网络分享功能自带dhcp和dns，所以设置方法和Mac稍有区别：在vmware/virtualbox中要关闭dhcp，在虚拟机中不需要自己添加路由和dns。
+
 
