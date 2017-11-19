@@ -13,7 +13,7 @@ pfctl -f 1.tmp.rule -e  #以上4条命令是为了开启nat
 
 在虚拟机中运行：
 ```
-ip route default via 192.168.56.1 dev eth0
-echo `nameserver 8.8.8.8`
+ip route default via 192.168.56.1 dev eth0  #添加网关
+echo `nameserver 8.8.8.8` >>/etc/resolv.conf #添加dns
 ```
 
