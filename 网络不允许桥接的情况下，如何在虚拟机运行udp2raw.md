@@ -9,6 +9,7 @@
 
 ### 虚拟机网络配置
 在VirtualBox的全局设置里，新建一个host-only网络(默认名称为vboxnet0),使用默认设置(确保dhcp是开启的)
+
 把虚拟机的网络设置成刚才创建的host-only网路
 
 ![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/mac_nat_vb1.PNG)
