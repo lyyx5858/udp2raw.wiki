@@ -5,7 +5,7 @@
 
 (注：不可以用虚拟机自带的NAT功能。无论是Vmware还是virtualBox的NAT，都不是真正的NAT)
 
-# Macos + Virtual Box
+# Macos + VirtualBox
 
 ### 虚拟机网络配置
 在VirtualBox的全局设置里，新建一个host-only网络(默认名称为vboxnet0),使用默认设置(确保dhcp是开启的)
@@ -39,8 +39,11 @@ echo `nameserver 8.8.8.8` >>/etc/resolv.conf #添加dns
 
 ### 总结
 
-以上就是全部配置了。正确配置后虚拟机可以正常上网，udp2raw也可以稳定运行。VMware应该也没问题。
+以上就是全部配置了。正确配置后虚拟机可以正常上网，udp2raw也可以稳定运行。
 
+# Macos + VMware
+
+按照上面的`Macos + VirtualBox`发挥一下。因为我的Mac上没vmware，就不演示了。
 
 # Windows + VirtualBox/VMware
 
