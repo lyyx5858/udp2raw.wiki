@@ -44,7 +44,7 @@ echo `nameserver 8.8.8.8` >>/etc/resolv.conf #添加dns
 
 # Macos + VMware
 
-按照上面的`Macos + VirtualBox`发挥一下。因为我的Mac上没vmware，就不演示了。
+按照上面的`Macos + VirtualBox`发挥一下。因为我的Mac上没有装vmware，就不演示了。
 
 # Windows + VirtualBox/VMware
 
