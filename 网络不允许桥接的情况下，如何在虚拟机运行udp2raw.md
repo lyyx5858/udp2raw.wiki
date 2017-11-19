@@ -64,7 +64,7 @@ echo `nameserver 8.8.8.8` >>/etc/resolv.conf #添加dns
 
 ![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/windows_nat.PNG)
 
-注意：设置网络分享后windows会接管这个host-only网络的dhcp，你的虚拟机ip可能会变，windows分配的ip一般是192.168.137.xxx。
+注意：设置网络分享后windows会接管这个host-only网络的dhcp，你的虚拟机ip可能会变，是正常的，windows分配的ip一般是192.168.137.xxx。
 
 ### 总结
 
