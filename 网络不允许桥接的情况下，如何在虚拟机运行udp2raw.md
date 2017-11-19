@@ -64,9 +64,9 @@ echo `nameserver 8.8.8.8` >>/etc/resolv.conf #添加dns
 
 把虚拟机的网络设置成刚才创建的host-only网路。(setting--->network adapter,网络类型选custom，然后选刚才建立的host-only网络)
 
-![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/windows_nat_vm1.PNG)
-
 ![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/windows_nat_vm2.PNG)
+
+![](https://raw.githubusercontent.com/wangyu-/udp2raw-tunnel/master/images/wiki/windows_nat_vm1.PNG)
 
 ### 在Windows里设置网络共享
 
