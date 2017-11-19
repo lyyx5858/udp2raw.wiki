@@ -22,6 +22,7 @@
 在mac上运行：
 ```
 sudo su # 先切换到root账号
+
 sysctl -w net.inet.ip.forwarding=1  
 sysctl -w net.inet.ip.fw.enable=1  ##这两条的命令是开启ip_forward
 
