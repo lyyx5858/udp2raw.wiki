@@ -5,6 +5,6 @@ Welcome to the udp2raw-tunnel wiki!
 [[网络不允许桥接的情况下，如何在虚拟机运行udp2raw]]
 
 ##### 其他信息
-udp2raw和UDPspeeder的很多用发都是通用的，更多信息可以参考UDPspeeder的wiki：
+udp2raw和UDPspeeder的很多用法都是通用的，更多信息可以参考UDPspeeder的wiki：
 
 https://github.com/wangyu-/UDPspeeder/wiki
