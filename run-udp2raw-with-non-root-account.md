@@ -1,4 +1,4 @@
-It's not security secure to run udp2raw with root. This page demonstrates how to run udp2raw with a non-root account.
+It's not security secure to run a program with root. This page demonstrates how to run udp2raw with a non-root account.
 
 You must have `setcap` as a prerequisite. `setcap` is shipped with most desktop linux distributions by defualt. But its seems to be missing on OpenWRT/LEDE.
 
