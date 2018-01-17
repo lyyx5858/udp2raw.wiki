@@ -4,7 +4,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[run udp2raw as non-root]]
 
-[[Contribution Guide]](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
+[Contribution Guide](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
 
 [[网络不允许桥接的情况下，如何在虚拟机运行udp2raw]]
 
