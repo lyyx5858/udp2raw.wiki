@@ -12,7 +12,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [luci-app for udp2raw](https://github.com/sensec/luci-app-udp2raw)
 
-[compile udp2raw on openwrt/lede](https://github.com/sensec/openwrt-udp2raw)
+[openwrt/lede makefile](https://github.com/sensec/openwrt-udp2raw)
 
 ##### 其他信息
 udp2raw和UDPspeeder的很多用法都是通用的，更多信息可以参考UDPspeeder的wiki：
