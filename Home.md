@@ -6,8 +6,11 @@ Welcome to the udp2raw-tunnel wiki!
 
 [Contribution Guide](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
 
-[[网络不允许桥接的情况下，如何在虚拟机运行udp2raw]]
+[luci-app-udp2raw](https://github.com/sensec/luci-app-udp2raw)
 
+[openwrt-udp2raw](https://github.com/sensec/openwrt-udp2raw)
+
+[[网络不允许桥接的情况下，如何在虚拟机运行udp2raw]]
 ##### 其他信息
 udp2raw和UDPspeeder的很多用法都是通用的，更多信息可以参考UDPspeeder的wiki：
 
