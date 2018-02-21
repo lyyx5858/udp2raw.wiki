@@ -6,7 +6,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [Contribution Guide](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
 
-[[faketcp方案和udp over tcp、udp in tcp的对比]]
+[[faketcp方案和常见的udp over tcp、udp in tcp方案的对比]]
 
 ##### windows/mac
 
