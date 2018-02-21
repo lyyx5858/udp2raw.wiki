@@ -1,6 +1,6 @@
 1. 首先，你的电脑上必须已经安装好了vmware或virtualbox。
 
-2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载：
+2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载打包好的镜像文件：
 
 并用虚拟机导入。
 
