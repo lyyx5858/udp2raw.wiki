@@ -26,11 +26,11 @@
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture5.PNG)
 
-7. 在setting页面，选择刚才添加的 server地址，点save & apply， Running Status 那里会显示RUNNING, 完成
+7. 在setting页面，选择刚才添加的 server地址，点save & apply， Running Status 那里会显示RUNNING, 完成。
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture6.PNG)
 
-然后你就可以在windows上访问192.168.100.94的udp2raw服务了。
+这样一个udp2raw的faketcp隧道就建立好了。本例中，在windows上用192.168.100.94:8855即可访问这个faketcp隧道。
 
 ## 补充说明
 
