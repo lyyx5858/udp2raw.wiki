@@ -26,7 +26,7 @@
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture3.PNG)
 
-##### 6. 在servers manage页面，添加一个server地址
+##### 6. 在servers manage页面，添加一个server地址, 填好端口、密码等。
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture5.PNG)
 
