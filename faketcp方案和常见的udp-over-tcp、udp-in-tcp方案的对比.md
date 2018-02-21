@@ -16,7 +16,7 @@ udp in tcp方案的特点：
 
 #### 如何自己验证
 
-在一条有丢包的网络上，同时建立一条tcp和udp的openvpn连接。
+在一条有一定丢包的网络上，同时建立一条tcp和udp的openvpn连接。
 
 1. 通过ping可以看出来，tcp的openvpn延迟明显会增大。
 
