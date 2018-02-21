@@ -6,6 +6,8 @@ Welcome to the udp2raw-tunnel wiki!
 
 [Contribution Guide](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
 
+[[FAQ]]
+
 ##### windows/mac
 
 [[在windows/mac上运行udp2raw客户端，带图形界面]]
