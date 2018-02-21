@@ -22,6 +22,6 @@ Q : 既然OpenVPN本身就支持TCP模式，那么使用udp2raw +OpenVPN(udp模�
 
 A : 因为前面提到的性能问题。
 
-Q: kcptun是靠把tcp转换成udp提升速度，配合udp2raw后岂不是又转回去了，那kcptun是不是就没效果了？
+Q: kcptun是靠把tcp转换成udp提升速度，配合udp2raw后岂不是又转回去了，这样kcptun是不是就没效果了？
 
 A : udp2raw只会把udp伪装成tcp，本质上还是udp，所以不会影响kcptun的效果。
