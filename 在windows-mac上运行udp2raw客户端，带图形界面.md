@@ -1,4 +1,8 @@
-1. 目前udp2raw运行在windows/mac上需要借助虚拟机的帮助。 需要在电脑上安装好vmware或virtualbox(100mb)。
+目前udp2raw运行在windows/mac上需要借助虚拟机的帮助。不过，我已经把环境打包好了，几乎没有什么操作难度，也几乎不需要敲命令。
+
+步骤：
+
+1. 需要在电脑上安装好vmware或virtualbox(100mb)。
 
 2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载打包好的镜像文件(15mb)：
 
@@ -40,6 +44,6 @@
 
 确保虚拟机运行在桥接模式，桥接的网卡必须是你日常上网所用的网卡。
 
-本文中的udp2raw图形界面的repo地址：
+本文中的udp2raw图形界面的repo地址(如果对你有帮助，请去给作者点个star)：
 
 https://github.com/sensec/luci-app-udp2raw
