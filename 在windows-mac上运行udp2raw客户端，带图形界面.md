@@ -1,4 +1,4 @@
-1. 在电脑上安装好vmware或virtualbox(100mb)。
+1. 目前udp2raw运行在windows/mac上需要借助虚拟机的帮助。 需要在电脑上安装好vmware或virtualbox(100mb)。
 
 2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载打包好的镜像文件(15mb)：
 
