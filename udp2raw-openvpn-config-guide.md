@@ -92,3 +92,6 @@ sndbuf 2000000      ##### important
 rcvbuf 2000000      ##### important
 txqueuelen 4000     ##### suggested
 ```
+
+# see also
+https://github.com/wangyu-/UDPspeeder/wiki/UDPspeeder-openvpn-config-guide
