@@ -12,7 +12,9 @@ udp over tcp、udp in tcp说的是一回事儿，是把udp协议封装到tcp协�
 
 ### udp2raw的faketcp方案是什么
 
-用raw socket给udp协议直接加上伪造的tcp包头，把udp伪装成tcp；本质上还是udp，不需要经过系统的tcp协议栈，所以不会引入上述的问题。但是伪装成tcp的udp流量可以骗过运营商的防火墙，获得更好的速度。 
+用raw socket给udp协议直接加上伪造的tcp包头，把udp伪装成tcp；本质上还是udp，不需要经过系统的tcp协议栈，所以不会引入上述的问题。
+
+但是伪装成tcp的udp流量可以骗过运营商的防火墙，可以避免udp断流。 
 
 ### 如何自己验证
 
