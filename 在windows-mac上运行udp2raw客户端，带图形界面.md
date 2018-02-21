@@ -30,7 +30,7 @@
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture6.PNG)
 
-这样一个udp2raw的faketcp隧道就建立好了。本例中，在windows上用192.168.100.94:8855即可访问这个faketcp隧道。
+这样一个udp2raw隧道就建立好了。本例中，在windows/mac上用192.168.100.94:8855即可访问这个udp2raw隧道。同一个路由器下的android 和ios设备，也可以用这个地址访问udp2raw隧道。
 
 ## 补充说明
 
