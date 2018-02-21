@@ -1,8 +1,6 @@
 1. 首先，你的电脑上必须已经安装好了vmware或virtualbox。
 
-2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载打包好的镜像文件：
-
-![](https://github.com/wangyu-/files/blob/master/images/vm/Capture7.PNG)
+2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载打包好的镜像文件：![](https://github.com/wangyu-/files/blob/master/images/vm/Capture7.PNG)
 
 并用虚拟机导入。
 
@@ -16,11 +14,19 @@
 
 如果需要密码，输入123456。你将会进入到一个web页面。
 
+![](https://github.com/wangyu-/files/blob/master/images/vm/Capture4.PNG)
+
 5. 选择，service -> udp2raw-tunnel。进入udp2raw界面
+
+![](https://github.com/wangyu-/files/blob/master/images/vm/Capture3.PNG)
 
 6. 在servers manage页面，添加一个server地址
 
+![](https://github.com/wangyu-/files/blob/master/images/vm/Capture5.PNG)
+
 7. 在setting页面，选择刚才添加的 server地址，点save & apply， Running Status 那里会显示RUNNING, 完成
+
+![](https://github.com/wangyu-/files/blob/master/images/vm/Capture6.PNG)
 
 然后你就可以在windows上访问192.168.100.94的udp2raw服务了。
 
