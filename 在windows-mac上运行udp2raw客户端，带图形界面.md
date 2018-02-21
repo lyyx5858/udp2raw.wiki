@@ -36,7 +36,7 @@
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture6.PNG)
 
-这样一个udp2raw隧道就建立好了。本例中，在windows/mac上用`192.168.100.94:8855`即可访问这个udp2raw隧道。在同一路由器下的其他设备，也一样可以用`192.168.100.94:8855`访问这个udp2raw隧道。
+这样一个udp2raw隧道就建立好了。可以直接搭配kcptun/finalspeed/openvpn等程序使用。本例中，在windows/mac上用`192.168.100.94:8855`即可访问这个udp2raw隧道。在同一路由器下的其他设备，也一样可以用`192.168.100.94:8855`访问这个udp2raw隧道。
 
 以后，如果你需要运行udp2raw客户端，只要把这个虚拟机开机就可以了，udp2raw客户端可以自动启动，不需要每次都进行以上的操作。
 
