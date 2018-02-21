@@ -26,6 +26,6 @@ Welcome to the udp2raw-tunnel wiki!
 [udp2raw+finalspeed step_by_step教程](https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/finalspeed_step_by_step.md)
 
 ##### 其他信息
-udp2raw和UDPspeeder的很多用法都是通用的，更多信息可以参考UDPspeeder的wiki：
+udp2raw和UDPspeeder本质上都是udp tunnel，很多用法都是通用的，更多信息可以参考UDPspeeder的wiki：
 
 https://github.com/wangyu-/UDPspeeder/wiki
