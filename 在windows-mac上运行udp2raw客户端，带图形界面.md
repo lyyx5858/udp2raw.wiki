@@ -1,0 +1,27 @@
+1. 首先，你的电脑上必须已经安装好了vmware或virtualbox。
+
+2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载：
+
+并用虚拟机导入。
+
+3. 给虚拟机开机，查看虚拟机的ip:
+
+这里是192.168.100.94
+
+4. 在浏览器中键入 `http://192.168.100.94`
+
+如果需要密码，输入123456。你将会进入到一个web页面。
+
+5. 选择，service -> udp2raw-tunnel。进入udp2raw界面
+
+6. 在servers manage页面，添加一个server地址
+
+7. 在setting页面，选择刚才添加的 server地址，点save & apply， Running Status 那里会显示RUNNING, 完成
+
+然后你就可以在windows上访问192.168.100.94的udp2raw服务了。
+
+## 补充说明
+
+重复 6. 7.步操作，可以同时运行多个udp2raw连接到不同的server
+
+确保虚拟机运行在桥接模式，确保虚拟机桥接到你上网所使用的网卡。
