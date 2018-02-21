@@ -30,7 +30,7 @@
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture5.PNG)
 
-##### 7. 在setting页面，选择刚才添加的 server地址，点save & apply， Running Status 那里会显示RUNNING, 完成。
+##### 7. 在setting页面，选择刚才添加的 server地址，点save & apply， Running Status 那里会显示RUNNING。完成。
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture6.PNG)
 
