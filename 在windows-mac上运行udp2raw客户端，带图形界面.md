@@ -10,7 +10,7 @@
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture7.PNG)
 
-用虚拟机导入。
+双击，导入虚拟机镜像。
 
 ##### 3. 给虚拟机开机，查看虚拟机的ip:
 
