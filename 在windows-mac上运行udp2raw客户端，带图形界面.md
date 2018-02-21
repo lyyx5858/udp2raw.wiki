@@ -34,7 +34,7 @@
 
 ![](https://github.com/wangyu-/files/blob/master/images/vm/Capture6.PNG)
 
-这样一个udp2raw隧道就建立好了。本例中，在windows/mac上用192.168.100.94:8855即可访问这个udp2raw隧道。同一个路由器下的android 和ios设备，也可以用这个地址访问udp2raw隧道。
+这样一个udp2raw隧道就建立好了。本例中，在windows/mac上用`192.168.100.94:8855`即可访问这个udp2raw隧道。同一个路由器下的android 和ios设备，也可以用`192.168.100.94:8855`访问udp2raw隧道。
 
 以后，只要这个虚拟机开机，udp2raw客户端就可以自动启动。不需要每次去网页都操作。
 
