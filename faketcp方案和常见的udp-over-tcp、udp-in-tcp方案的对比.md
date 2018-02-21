@@ -25,3 +25,7 @@ A : 因为前面提到的性能问题。
 Q: kcptun是靠把tcp转换成udp提升速度，配合udp2raw后岂不是又转回去了，这样kcptun是不是就没有加速效果了？
 
 A : udp2raw只会把udp伪装成tcp，本质上还是udp，所以不会影响kcptun的效果。
+
+Q: 有人说用kcptun+udp2raw还不如直接用tcp？
+
+A: 跟上一个问题同样的道理。udp2raw只是伪装协议，并不会把你的协议真的变成tcp。用kcptun+udp2raw后，你所使用的仍然是kcp+udp协议
