@@ -1,7 +1,7 @@
 # udp2raw+openvpn config guide
-![image_vpn](https://github.com/wangyu-/udp2raw-tunnel/images/openvpn.PNG)
+![image_vpn](https://github.com/wangyu-/udp2raw-tunnel/blob/master/images/openvpn.PNG)
 
-![image4](https://github.com/wangyu-/udp2raw-tunnel/images/image4.PNG)
+![image4](https://github.com/wangyu-/udp2raw-tunnel/blob/master/images/image4.PNG)
 
 # udp2raw command
 #### run at server side
