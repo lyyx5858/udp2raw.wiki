@@ -2,9 +2,13 @@
 
 2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载打包好的镜像文件：
 
+![](https://github.com/wangyu-/files/blob/master/images/vm/Capture7.PNG)
+
 并用虚拟机导入。
 
 3. 给虚拟机开机，查看虚拟机的ip:
+
+![](https://github.com/wangyu-/files/blob/master/images/vm/Capture.PNG)
 
 这里是192.168.100.94
 
