@@ -16,14 +16,6 @@ udp over tcp、udp in tcp说的是一回事儿，是把udp协议封装到tcp协�
 
 但是伪装成tcp的udp流量可以骗过运营商的防火墙，可以避免udp断流。 
 
-### 如何自己验证/实验
-
-在一条有一定丢包的网络上，同时建立一条tcp和udp的openvpn连接。
-
-1. 通过ping可以看出来，tcp的openvpn延迟明显会增大。
-
-2. 通过iperf3测速可以发现，tcp的openvpn速度要低很多，而且波动大。 如果用ipef3 -P10 （10个线程去压），经过几秒以后tcp模式的openvpn速度会跌到0，而且10秒内都无法恢复，而且tcp模式的openvpn可能会直接掉线。 
-
 ### 回答一些常见误解
 
 Q : 既然OpenVPN本身就支持TCP模式，那么使用udp2raw +OpenVPN(udp模式)还有什么用，直接使用OpenVPN(tcp模式)不就可以了吗？
