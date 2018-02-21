@@ -16,6 +16,11 @@ Welcome to the udp2raw-tunnel wiki!
 
 [openwrt/lede makefile](https://github.com/sensec/openwrt-udp2raw)
 
+##### 搭配kcptun/finalspeed
+[udp2raw+kcptun step_by_step教程](kcptun_step_by_step.md)
+### 中转 finalspeed
+[udp2raw+finalspeed step_by_step教程](finalspeed_step_by_step.md)
+
 ##### 其他信息
 udp2raw和UDPspeeder的很多用法都是通用的，更多信息可以参考UDPspeeder的wiki：
 
