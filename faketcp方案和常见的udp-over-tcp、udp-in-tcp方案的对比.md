@@ -1,4 +1,4 @@
-##### udp over tcp、udp in tcp方案
+#### udp over tcp、udp in tcp方案
 
 udp over tcp、udp in tcp说的是一回事儿，是把udp协议封装到tcp协议里发送。 常见的有$$R的tcp in udp模式，还有tcp模式的openvpn。 这种方式是把udp数据包打包封装后用tcp协议来发送。 本质上是发送时把udp转换成tcp，然后在接收方恢复出来。
 
@@ -10,11 +10,11 @@ udp in tcp方案的特点：
 
 2. 如果带宽充足，udp in tcp方案也会工作得很好；如果udp数据发送的数据一但超过了tcp的带宽，连接就会卡住一段时间，有时候会造成超过10秒的时间无法发送数据。（可靠传输、拥塞控制造成的副作用）
 
-##### faketcp方案
+#### faketcp方案
 
 用raw socket给udp协议直接加上伪造的tcp包头，把udp伪装成tcp；本质上还是udp，不需要经过系统的tcp协议栈，所以不会引入上述的问题。 
 
-##### 如何自己验证
+#### 如何自己验证
 
 在一条有丢包的网络上，同时建立一条tcp和udp的openvpn连接。
 
