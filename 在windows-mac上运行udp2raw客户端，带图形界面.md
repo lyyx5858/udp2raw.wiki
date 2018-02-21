@@ -37,3 +37,7 @@
 重复 6. 7.步操作，可以同时运行多个udp2raw连接到不同的server
 
 确保虚拟机运行在桥接模式，确保虚拟机桥接到你上网所使用的网卡。
+
+本文中的udp2raw图形界面的repo地址：
+
+https://github.com/sensec/luci-app-udp2raw
