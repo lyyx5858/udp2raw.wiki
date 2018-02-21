@@ -2,7 +2,7 @@
 
 步骤：
 
-##### 1. 需要在电脑上安装好vmware或virtualbox(100mb)。
+##### 1. 在电脑上安装好vmware或virtualbox(100mb)。
 
 ##### 2. 去[releases](https://github.com/wangyu-/udp2raw-tunnel/releases)中下载打包好的镜像文件(15mb)：
 
