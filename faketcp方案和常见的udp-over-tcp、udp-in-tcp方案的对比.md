@@ -16,7 +16,7 @@ udp over tcp、udp in tcp说的是一回事儿，是把udp协议封装到tcp协�
 
 但是伪装成tcp的udp流量可以骗过运营商的防火墙，可以避免udp断流。 
 
-### 如何自己验证
+### 如何自己验证/实验
 
 在一条有一定丢包的网络上，同时建立一条tcp和udp的openvpn连接。
 
