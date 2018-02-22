@@ -16,7 +16,7 @@ udp over tcp、udp in tcp说的是一回事儿，是把udp协议封装到tcp协�
 
 但是伪装成tcp的udp流量可以骗过运营商的防火墙，可以避免udp断流。 
 
-faketcp跟udp in tcp方案相比的一个缺点是无法(有效)穿透tcp代理，比如haproxy；在没有tcp代理的情况下，一般没有问题。
+faketcp跟udp in tcp方案相比的一个缺点是无法(有效)穿透tcp代理，比如haproxy；在路径上没有tcp代理的情况下，一般没有问题。
 
 ### 回答一些常见误解
 
