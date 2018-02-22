@@ -16,6 +16,8 @@ udp over tcp、udp in tcp说的是一回事儿，是把udp协议封装到tcp协�
 
 但是伪装成tcp的udp流量可以骗过运营商的防火墙，可以避免udp断流。 
 
+faketcp跟udp in tcp方案相比的一个缺点是无法(有效)穿透tcp代理，比如haproxy；在没有tcp代理的情况下，一般没有问题。
+
 ### 回答一些常见误解
 
 Q : 既然OpenVPN本身就支持TCP模式，那么使用udp2raw +OpenVPN(udp模式)还有什么用，直接使用OpenVPN(tcp模式)不就可以了吗？
