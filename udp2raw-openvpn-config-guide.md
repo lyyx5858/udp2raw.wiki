@@ -95,3 +95,7 @@ txqueuelen 4000     ##### suggested
 
 # see also
 https://github.com/wangyu-/UDPspeeder/wiki/UDPspeeder-openvpn-config-guide
+
+# to redirect traffic check
+https://github.com/wangyu-/tinyfecVPN/wiki/redirect-all-traffic-through-tinyfecVPN
+https://github.com/wangyu-/tinyfecVPN/wiki
