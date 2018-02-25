@@ -10,7 +10,7 @@ In this case, its as expected, you can ignore it.
 
 #### 3. You killed udp2raw server while udp2raw client is running. Or you are using udp2raw to connect to an non-existed server. Then you may get rst==1 from client log. 
 
-Start/re-start your server. And ignore the previous rst==1 logs.
+Start your server. And ignore the previous rst==1 logs.
 
 #### 4. Not covered by the above scenes, but you still got rst==1
 
