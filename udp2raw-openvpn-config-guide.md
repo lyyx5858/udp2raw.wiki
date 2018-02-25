@@ -94,5 +94,6 @@ txqueuelen 4000     ##### suggested
 ```
 
 # to transparently redirect traffic
-check:
+Check:
+
 https://github.com/wangyu-/UDPspeeder/wiki/UDPspeeder-openvpn-config-guide
