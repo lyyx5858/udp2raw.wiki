@@ -8,7 +8,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [Contribution Guide](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
 
-[[rst==1 in log]]
+[[rst==1]]
 
 [[Frequently Asked Questions]]
 
