@@ -2,7 +2,7 @@ You may get rst==1 in the following scenes:
 
 #### 1. You didnt run udp2raw with `-a` option, nor did you add the necessary iptables rule manually. Then you may get rst==1 from any sides.
 
-In this case, you have to run udp2raw with `-a` option, or add iptables-rules manually(maybe with the help of `-g` option)
+In this case,its not suggested to ignore it, you have to run udp2raw with `-a` option, or add iptables-rules manually(maybe with the help of `-g` option).
 
 #### 2. You killed udp2raw client after a connection has already established to server. Then you may get rst==1 from server log.
 
