@@ -93,8 +93,7 @@ rcvbuf 2000000      ##### important
 txqueuelen 4000     ##### suggested
 ```
 
-# see also
-https://github.com/wangyu-/UDPspeeder/wiki/UDPspeeder-openvpn-config-guide
+# to redirect all traffic through udp2raw+openvpn
 
-# to redirect all traffic check
-https://github.com/wangyu-/tinyfecVPN/wiki/redirect-all-traffic-through-tinyfecVPN
+check this article, its essentially same:
+https://github.com/wangyu-/UDPspeeder/wiki/UDPspeeder-openvpn-config-guide
