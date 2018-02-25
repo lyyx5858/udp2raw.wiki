@@ -94,6 +94,6 @@ txqueuelen 4000     ##### suggested
 ```
 
 # to transparently redirect traffic
-Check:
+Check this article,its same for udp2raw+OpenVPN :
 
 https://github.com/wangyu-/UDPspeeder/wiki/UDPspeeder-openvpn-config-guide
