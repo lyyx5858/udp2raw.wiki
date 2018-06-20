@@ -18,7 +18,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量)
 
-[[在windows/mac上用虚拟机运行udp2raw客户端，带图形界面]]
+[[在windows/mac上运行udp2raw客户端，带图形界面]](虚拟机)
 
 [[网络不允许桥接的情况下，如何在虚拟机运行udp2raw]]
 
