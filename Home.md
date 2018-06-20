@@ -1,9 +1,5 @@
 Welcome to the udp2raw-tunnel wiki!
 
-windows/mac用户请看： https://github.com/wangyu-/udp2raw-multiplatform 
-
-for windows/mac user, check: https://github.com/wangyu-/udp2raw-multiplatform
-
 [[how to choose a binary for your device]]
 
 [[run udp2raw as non-root]]
@@ -19,6 +15,8 @@ for windows/mac user, check: https://github.com/wangyu-/udp2raw-multiplatform
 [[faketcp方案和常见的udp over tcp、udp in tcp方案的对比]]
 
 ##### windows/mac
+
+[udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量)
 
 [[在windows/mac上运行udp2raw客户端，带图形界面]]
 
