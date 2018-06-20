@@ -1,5 +1,8 @@
 Welcome to the udp2raw-tunnel wiki!
 
+windows/mac用户请看： https://github.com/wangyu-/udp2raw-multiplatform 
+for windows/mac user, check: https://github.com/wangyu-/udp2raw-multiplatform
+
 [[how to choose a binary for your device]]
 
 [[run udp2raw as non-root]]
