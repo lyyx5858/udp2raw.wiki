@@ -22,6 +22,8 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[网络不允许桥接的情况下，如何在虚拟机运行udp2raw]]
 
+see also: https://github.com/wangyu-/udp2raw-multiplatform
+
 ##### OpenWRT/LEDE
 
 [luci-app for udp2raw](https://github.com/sensec/luci-app-udp2raw)
