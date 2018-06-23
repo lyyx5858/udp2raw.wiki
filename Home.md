@@ -12,7 +12,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[Frequently Asked Questions]]
 
-[Build Guide](https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/build_guide.md)
+[How to build](https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/build_guide.md)
 
 [[faketcp方案和常见的udp over tcp、udp in tcp方案的对比]]
 
