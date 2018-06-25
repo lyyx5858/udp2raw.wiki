@@ -1,4 +1,6 @@
 Welcome to the udp2raw-tunnel wiki!
+#### NEWS 2018/06/20 : udp2raw [windows/mac版](https://github.com/wangyu-/udp2raw-multiplatform)已发布。 udp2raw [windows/mac version](https://github.com/wangyu-/udp2raw-multiplatform) hash been released.
+
 
 [[how to choose a binary for your device]]
 
