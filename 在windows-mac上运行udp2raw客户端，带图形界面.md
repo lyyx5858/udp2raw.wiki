@@ -1,3 +1,7 @@
+##### UPDATED 2018/06/28 最新的udp2raw已经可以原生运行在windows/mac上了,见[这里](https://github.com/wangyu-/udp2raw-multiplatform)
+
+## 以下是教程原文
+
 目前udp2raw运行在windows/mac上需要借助虚拟机的帮助。不过，我已经把环境打包好了，几乎没有什么操作难度，也几乎不需要敲命令。
 
 步骤：
