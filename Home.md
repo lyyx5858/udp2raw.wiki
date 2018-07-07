@@ -24,6 +24,8 @@ Welcome to the udp2raw-tunnel wiki!
 
 [ipv6支持相关](https://github.com/wangyu-/UDPspeeder/wiki/ipv6支持相关)
 
+[dns支持相关](https://github.com/wangyu-/UDPspeeder/wiki/dns支持相关)
+
 ##### windows/mac
 
 [udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量)
