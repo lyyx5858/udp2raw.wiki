@@ -14,15 +14,13 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[Frequently Asked Questions]]
 
+[ipv6 and domain](https://github.com/wangyu-/UDPspeeder/wiki/ipv6-and-domain)
+
 [How to build](https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/build_guide.md)
 
 [[常见错误]]
 
 [[进程保活]]
-
-[ipv6支持相关](https://github.com/wangyu-/UDPspeeder/wiki/ipv6支持相关)
-
-[dns支持相关](https://github.com/wangyu-/UDPspeeder/wiki/dns支持相关)
 
 [[faketcp方案和常见的udp over tcp、udp in tcp方案的区别]]
 
