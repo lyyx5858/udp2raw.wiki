@@ -18,7 +18,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [How to build](https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/build_guide.md)
 
-[[Related Works]]
+[[Related works]]
 
 [[常见错误]]
 
