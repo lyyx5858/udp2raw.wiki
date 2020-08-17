@@ -20,6 +20,8 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[Related works]]
 
+[[Notes on encryption]]
+
 [[常见错误]]
 
 [[进程保活]]
