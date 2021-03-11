@@ -23,7 +23,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[Notes on encryption]]
 
-[[Known issues]]
+[[Known issues and solutions]]
 ## 中文
 
 [[中文文章]]
