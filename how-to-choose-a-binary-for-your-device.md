@@ -25,6 +25,12 @@ Run udp2raw_x86_asm_aes inside the virtual machine(make sure network adapter of 
 
 NOTE: you can copy udp2raw into the virtual machine by using scp.
 
+##### update
+
+there is a native client-only version of udp2raw on windows and mac now:
+
+https://github.com/wangyu-/udp2raw-multiplatform
+
 ### Other Linux-based Device
 You have to build by yourself. Check:
 
