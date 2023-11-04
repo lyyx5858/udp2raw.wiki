@@ -19,6 +19,8 @@ Welcome to the udp2raw-tunnel wiki!
 
 [ipv6 and domain](https://github.com/wangyu-/UDPspeeder/wiki/ipv6-and-domain)
 
+[[bypass mtu limitation]]
+
 [[How to build]]
 
 [[Related works]]
