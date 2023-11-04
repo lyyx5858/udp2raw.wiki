@@ -9,7 +9,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[udp2raw+openvpn config guide]] 
 
-[[udp2raw + wireguard example configurations]]
+[[udp2raw + wireguard example configurations]]  (newly added)
 
 [Contribution Guide](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
 
@@ -19,7 +19,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [ipv6 and domain](https://github.com/wangyu-/UDPspeeder/wiki/ipv6-and-domain)
 
-[[bypass mtu limitation]]
+[[bypass mtu limitation]] (newly added)
 
 [[How to build]]
 
