@@ -7,7 +7,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[run udp2raw as non-root]]
 
-[[udp2raw+openvpn config guide]]
+[[udp2raw+openvpn config guide]] [[udp2raw + wireguard example configurations]]
 
 [Contribution Guide](https://github.com/wangyu-/udp2raw-tunnel/issues/17)
 
