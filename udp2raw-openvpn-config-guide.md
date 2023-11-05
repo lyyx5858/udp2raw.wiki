@@ -104,3 +104,6 @@ https://github.com/wangyu-/UDPspeeder/wiki/UDPspeeder-openvpn-config-guide
 
 #### Note
 If you want to transparently redirect traffic by VPN, it's very important to add a route exception (on client side) so that the VPN won't hijack udp2raw's traffic. Since your VPN traffic goes throught udp2raw, if your VPN hijacks udp2raw's traffic then there will be a traffic loop and your udp2raw will lost connection.
+
+#### Note2 
+for the reason of a smaller MTU see https://github.com/wangyu-/udp2raw/wiki/about-mtu
