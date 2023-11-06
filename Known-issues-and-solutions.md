@@ -38,4 +38,5 @@ make sure your virtual machine's virtual network adapter is running as bridged m
 
 ### Run inside docker
 only works on linux and `--network=host` is used.
+
 It doesn't work on other OS, since other OS's docker doesnt support raw socket.
